@@ -35,6 +35,7 @@ jobs:
 
       - name: Install dependencies
         run: npm install --no-audit --no-fund
+        # Use npm install to avoid the GitHub Actions npm exit-handler issue seen earlier.
 
       - name: Build application
         run: npm run build
